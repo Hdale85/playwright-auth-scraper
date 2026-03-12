@@ -1,0 +1,52 @@
+[
+  {
+    "rank": 1,
+    "title": "Llama 3: Meta's Most Capable Open Source LLM Yet",
+    "url": "https://ai.meta.com/blog/meta-llama-3/",
+    "points": 1847,
+    "author": "meetpateltech",
+    "comments_count": 612,
+    "posted_time": "2024-04-18T14:22:10",
+    "hn_item_url": "https://news.ycombinator.com/item?id=40077533"
+  },
+  {
+    "rank": 2,
+    "title": "Show HN: I built a terminal emulator in the browser using WebAssembly",
+    "url": "https://wasmer.io/blog/wasmer-terminal",
+    "points": 934,
+    "author": "syrusakbary",
+    "comments_count": 187,
+    "posted_time": "2024-04-17T09:45:31",
+    "hn_item_url": "https://news.ycombinator.com/item?id=40071042"
+  },
+  {
+    "rank": 3,
+    "title": "The missing semester of your CS education — Shell scripting deep dive",
+    "url": "https://missing.csail.mit.edu/2020/shell-tools/",
+    "points": 723,
+    "author": "anuragnkrgupta",
+    "comments_count": 94,
+    "posted_time": "2024-04-18T07:11:55",
+    "hn_item_url": "https://news.ycombinator.com/item?id=40074918"
+  },
+  {
+    "rank": 4,
+    "title": "SQLite 3.46 brings significant write performance improvements",
+    "url": "https://sqlite.org/releaselog/3_46_0.html",
+    "points": 589,
+    "author": "drh",
+    "comments_count": 143,
+    "posted_time": "2024-04-17T21:02:44",
+    "hn_item_url": "https://news.ycombinator.com/item?id=40073847"
+  },
+  {
+    "rank": 5,
+    "title": "Ask HN: What are you building this weekend?",
+    "url": "https://news.ycombinator.com/item?id=40075912",
+    "points": 412,
+    "author": "dang",
+    "comments_count": 528,
+    "posted_time": "2024-04-18T00:00:01",
+    "hn_item_url": "https://news.ycombinator.com/item?id=40075912"
+  }
+]
